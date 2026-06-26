@@ -1,0 +1,41 @@
+<!DOCTYPE html> #Version del html
+<html lang="en"> #Idioma
+    <head> #La web
+        <title>Aprendiendo HTML con Dalto</title> #Titulo de la web, cuando se busca
+    </head>
+#Parte visible	<Body> 
+#Titulo <h1>Hola</h1>  (H1 se usa una sola vez)
+#Parrafo <p> jasjds </p>	
+
+
+</body> 
+</html>
+
+truco:
+h$*6 #Crea 6 elementos H
+--------------------------------------------
+#Se usa para listas ordenadas (recetas o pasos) <ol>
+#Enumera <li1> </li1>
+	</ol>
+#Se una para listas desordenadas o navegación (Menu o iconos) <ul>
+		<li></li>
+	</ul>
+--------------------------------------------
+#Se usa para enlaces <a href=""></a>
+
+(Puedo navegar entre enlaces)
+
+#Se usa para abrir en esta pestaña o en otra --- target="_blank" (Otra pestaña)
+--- target="_self" (Misma pestaña - No hace falta poner nada y lo hace igual)
+
+#Se usa para poner subtitulos a los enlaces o palabras ---- title="----"
+
+--------------------------------------------
+#Se puede usar para poner imagenes <img src="---" alt="--" #Para descripcion de imagen
+
+#Si queremos darle enlace a un archivo local en otra carpeta, se utiliza dos puntos y barra, ejemplo: <a href="../listas.html"
+--------------------------------------------
+#Para colocar formularios <form>
+				<input type="text" #Formulario tipo texto
+				<input type="sumbit"> #Tipo enviar
+			</form>

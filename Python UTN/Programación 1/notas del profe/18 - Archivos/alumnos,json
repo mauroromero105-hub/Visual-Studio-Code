@@ -1,0 +1,23 @@
+[
+    {
+        "nombre": "Mariano",
+        "apellido": "Fernandez",
+        "genero": "Masculino",
+        "edad": 33,
+        "nota_final": 8
+    },
+    {
+        "nombre": "Jose",
+        "apellido": "Perez",
+        "genero": "Masculino",
+        "edad": 25,
+        "nota_final": 4
+    },
+    {
+        "nombre": "Ana",
+        "apellido": "Gomez",
+        "genero": "Femenino",
+        "edad": 41,
+        "nota_final": 9
+    }
+]
